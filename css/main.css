@@ -1,0 +1,21 @@
+@font-face{
+    font-family: BlackOpsOne ;
+    src: url(./fonts/BlackOpsOne.ttf);
+}
+
+*{
+    direction: rtl;
+    font-family: BlackOpsOne ;
+    /*المنت های داخل بوردر از یک مقدار خاصی بیشتر تخطی نمیکند*/
+    box-sizing: border-box;
+}
+
+body{
+    font-size: 16px;
+    margin: 0px;
+}
+
+a{
+    /*خط زیرتگ های ای رو برداشتیم*/
+    text-decoration: none;
+}
