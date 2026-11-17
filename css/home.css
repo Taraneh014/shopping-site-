@@ -3,7 +3,12 @@ header{
 }
 
 header nav{
-
+    display: flex;
+    /*عناصر داخل این بلوک فلکس را طوری مرتب میکند که اولین
+     عنصر در ابتدا آخرین عنصر در انتها و فاصله بین عناصر به
+    طور مساوی تقسیم شود*/
+    justify-content: space-between;
+    padding: 15px 20px;
 }
 
 header nav .nav-right {
