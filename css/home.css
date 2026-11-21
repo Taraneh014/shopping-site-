@@ -22,7 +22,7 @@ header nav .nav-right a {
     color: #444;
     padding: 5px 10px;
     margin: 0px 5px;
-    font-size: 1.4em;
+    font-size: 1.2em;
 }
 
 header nav .nav-left {
@@ -30,7 +30,12 @@ header nav .nav-left {
 }
 
 header nav .nav-left .register-login-btn{
-
+    border: 1px solid #666;
+    padding: 5px 8px;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    
 }
 
 header nav .nav-left .register-login-btn a {
@@ -38,5 +43,6 @@ header nav .nav-left .register-login-btn a {
 }
 
 header nav .nav-left .register-login-btn i {
-
+    color: #444;
+    margin: 0px 10px ;
 }
