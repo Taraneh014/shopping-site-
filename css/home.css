@@ -40,7 +40,8 @@ header nav .nav-left .register-login-btn{
 }
 
 header nav .nav-left .register-login-btn a {
-
+    margin: 7px;
+    color: #333;
 }
 
 header nav .nav-left .register-login-btn i {

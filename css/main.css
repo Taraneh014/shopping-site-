@@ -1,11 +1,11 @@
 @font-face{
-    font-family: BlackOpsOne ;
-    src: url(./fonts/BlackOpsOne.ttf);
+    font-family: Vazir ;
+    src: url(../fonts/Vazir-Bold.ttf);
 }
 
 *{
     direction: rtl;
-    font-family: BlackOpsOne ;
+    font-family: Vazir ;
     /*المنت های داخل بوردر از یک مقدار خاصی بیشتر تخطی نمیکند*/
     box-sizing: border-box;
 }
