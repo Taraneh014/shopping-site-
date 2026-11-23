@@ -1,3 +1,9 @@
+
+
+
+/* navigation section */
+
+
 header{
     font-size: 1em;
 }
@@ -48,4 +54,42 @@ header nav .nav-left .register-login-btn i {
     color: #444;
     margin: 0px 10px ;
     font-size: 1.3em;
+}
+
+
+
+/* slider section  */
+
+
+.slider{
+    position: relative;
+    font-size: 1em;
+}
+
+.slider .slides {
+    position: relative;
+}
+
+.slider .slides .item{
+
+}
+
+.slider .slides .item img {
+    width: 100%;
+}
+
+.slider .slides .item span{
+    position: absolute;
+}
+
+.slider .slides .active{
+
+}
+
+.slider .buttons {
+
+}
+
+.slider .buttons i{
+    position: absolute;
 }
