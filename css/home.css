@@ -81,6 +81,12 @@ header nav .nav-left .register-login-btn i {
 .slider .slides .item span{
     /* ********** */
     position: absolute;
+    z-index: 1;
+    color: aqua;
+    right: 5%;
+    top: 40%;
+    font-size: 1.8em;
+
 }
 
 .slider .slides .active{
