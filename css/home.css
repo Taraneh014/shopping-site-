@@ -71,7 +71,7 @@ header nav .nav-left .register-login-btn i {
 }
 
 .slider .slides .item{
-
+    display: none;
 }
 
 .slider .slides .item img {
@@ -79,17 +79,30 @@ header nav .nav-left .register-login-btn i {
 }
 
 .slider .slides .item span{
+    /* ********** */
     position: absolute;
 }
 
 .slider .slides .active{
-
+    display: block;
 }
 
 .slider .buttons {
-
+    /* ********** */
+    position: absolute;
+    bottom: 30px;
+    left: 40px;
+    /* برای اینکه آیتم ها روی هم قرار نگیرن */
+    z-index: 1;
 }
 
 .slider .buttons i{
-    position: absolute;
+    color: white;
+    margin: 5px;
+    cursor: pointer;
 }
+
+.slider .buttons i:hover{
+    color: rgba(255,255 , 255, 0.5);
+}
+
