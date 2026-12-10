@@ -82,7 +82,7 @@ header nav .nav-left .register-login-btn i {
     /* ********** */
     position: absolute;
     z-index: 1;
-    color: aqua;
+    color: #333;
     right: 5%;
     top: 40%;
     font-size: 1.8em;
