@@ -233,7 +233,12 @@ header nav .nav-left .register-login-btn i {
 }
 
 .super-offer-section .title {
-    
+    background-color: #e63946;
+    color: white;
+    padding: 8px 50px;
+    display: inline-block;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
 }
 
 .super-offer-section .name {
