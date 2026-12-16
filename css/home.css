@@ -210,67 +210,61 @@ header nav .nav-left .register-login-btn i {
 }
 
 
-/* supper offer section  */
+/* super offer section */
 
-
-.supper-offer-section{
-
+.super-offer-section {
+    padding: 20px;
+    font-size: 1em;
 }
 
-.supper-offer-section .title{
-
-}
-
-.supper-offer-section .body{
-
-}
-
-.supper-offer-section .body .image-container{
+.super-offer-section .super-offer-box {
     
 }
 
-.supper-offer-section .body .image-container img{
-    
-}
-
-
-.supper-offer-section .body .spesification{
-    
-}
-
-.supper-offer-section .body .spesification .price-and-discount{
-    
-}
-
-.supper-offer-section .body .spesification .price-and-discount .price{
-    
-}
-
-.supper-offer-section .body .spesification .price-and-discount .off{
-    
-}
-
-.supper-offer-section .body .spesification .title{
-    
-}
-
-.supper-offer-section .body .spesification .counter-down{
-    
-}
-
-.supper-offer-section .body .spesification .remaining-time{
-    
-}
-
-.supper-offer-box{
+.super-offer-section .banner {
 
 }
 
-.banner{
+.super-offer-section .banner img {
 
 }
 
-.banner img{
+.super-offer-section .title {
 
 }
 
+.super-offer-section .body {
+
+}
+
+.super-offer-section .image-container {
+
+}
+
+.super-offer-section .image-container img {
+
+}
+
+.super-offer-section .specification {
+
+}
+
+.super-offer-section .price-and-discount {
+
+}
+
+.super-offer-section .price {
+
+}
+
+.super-offer-section .off {
+
+}
+
+.super-offer-section .counter-down {
+
+}
+
+.super-offer-section .remaining-time {
+
+}
