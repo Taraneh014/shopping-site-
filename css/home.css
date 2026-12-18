@@ -263,6 +263,8 @@ header nav .nav-left .register-login-btn i {
 
 .super-offer-section .image-container {
     flex: 1;
+    text-align: center;
+    padding: 30px;
 }
 
 .super-offer-section .image-container img {
