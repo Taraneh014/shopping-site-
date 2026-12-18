@@ -268,8 +268,9 @@ header nav .nav-left .register-login-btn i {
 }
 
 .super-offer-section .image-container img {
-    width: 100%;
+    width: 80%;
     height: auto;
+    margin: 20px 0px 0px 0px ;
 }
 
 .super-offer-section .specification {
