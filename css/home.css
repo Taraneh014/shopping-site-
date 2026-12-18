@@ -278,15 +278,23 @@ header nav .nav-left .register-login-btn i {
 }
 
 .super-offer-section .price-and-discount {
-
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
 }
 
 .super-offer-section .price {
-
+    margin-left: 50px;
+    color: #444;
+    font-size: 1.2em;
 }
 
 .super-offer-section .off {
-
+    display: inline;
+    background-color: #e63946;
+    color: white;
+    padding: 5px 20px;
+    border-radius: 50px;
 }
 
 .super-offer-section .counter-down {
