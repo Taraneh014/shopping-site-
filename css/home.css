@@ -320,6 +320,7 @@ header nav .nav-left .register-login-btn i {
 }
 
 .super-offer-section .remaining-time {
-
+    color: #777;
+    font-size: .8em;
 }
 
