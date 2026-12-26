@@ -112,7 +112,7 @@ header nav .nav-left .register-login-btn i {
 /* Products Section */
 
 .products {
-    padding: 50px 30px;
+    padding: 12px 11px;
     text-align: center;
     background-color: #f8f8f8d4;
 }
@@ -120,7 +120,7 @@ header nav .nav-left .register-login-btn i {
 .products h2 {
     font-size: 1.8em;
     color: #333;
-    margin-bottom: 35px;
+    margin-bottom: 12px;
 }
 
 .product-container {
@@ -213,7 +213,7 @@ header nav .nav-left .register-login-btn i {
 /* super offer section */
 
 .super-offer-section {
-    padding: 20px;
+    padding: 12px;
     font-size: 1em;
     /* *********** */
     display: flex;
@@ -332,3 +332,4 @@ header nav .nav-left .register-login-btn i {
     border-radius: 12px;
     box-shadow: 11px 10px 5px #444;
 }
+
