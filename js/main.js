@@ -8,7 +8,7 @@ function setTime(){
     let s = Math.floor(remainingTime%3600)%60;
     document.querySelector('#hours').innerHTML = h ;
     document.querySelector('#minutes').innerHTML = m ;
-    document.querySelector('#seconeds').innerHTML = s ;
+    document.querySelector('#seconds').innerHTML = s ;
 }
 
 setInterval(()=>{
